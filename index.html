@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Мой блог о веб-разработке — HTML, CSS, JavaScript по шагам">
+    <title>Мой блог о веб-разработке</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+    <header class="header"> <!-- Блок .header -->
+        <div class="header__logo">Мой блог</div> <!-- Элемент .header__logo -->
+        <input type="checkbox" id="nav-toggle" class="header__toggle">
+        <label for="nav-toggle" class="header__toggle-label" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="header__nav" aria-label="Главное меню">
+            <ul>
+                <li><a href="#hero">Главная</a></li>
+                <li><a href="#articles">Статьи</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+
+    <section class="hero" id="hero">
+        <h1 id="title">Мой блог о веб-разработке</h1>
+        <p>Учусь с нуля, делюсь опытом. HTML, CSS, JavaScript — по шагам.</p>
+        <a href="#articles" class="hero-btn">Читать статьи</a>
+    </section>
+    <main>
+        <section class="container" id="articles">
+            <h2>Последние статьи</h2>
+
+            <div class="articles">
+                <article class="article-card">
+                    <h3>Как я начал изучать веб-разработку</h3>
+                    <p>Привет! Это моя первая статья. Я решил освоить IT с нуля, и вот мои первые шаги.</p>
+                    <a href="#" class="read-more">Читать далее →</a>
+                </article>
+
+                <article class="article-card">
+                    <h3>Почему я выбрал именно веб?</h3>
+                    <p>Мне всегда нравилось видеть результат своей работы сразу в браузере. Это очень мотивирует!</p>
+                    <a href="#" class="read-more">Читать далее →</a>
+                </article>
+
+                <article class="article-card">
+                    <h3>Мой план обучения</h3>
+                    <p>Начал с HTML, затем CSS, потом JavaScript. Разберём по шагам, что и в каком порядке учить.</p>
+                    <a href="#" class="read-more">Читать далее →</a>
+                </article>
+
+                <article class="article-card">
+                    <h3>Первые сложности</h3>
+                    <p>Сначала я боялся работать с тегами. Оказалось, что всё не так страшно, как кажется.</p>
+                    <a href="#" class="read-more">Читать далее →</a>
+                </article>
+
+                <article class="article-card">
+                    <h3>Инструменты разработчика</h3>
+                    <p>VS Code, DevTools, Live Server — что нужно новичку в первую очередь и как это настроить.</p>
+                    <a href="#" class="read-more">Читать далее →</a>
+                </article>
+
+                <article class="article-card">
+                    <h3>Мои достижения за месяц</h3>
+                    <p>Выучил 10<sup>+</sup> тегов, знаю формулу воды H<sub>2</sub>O и делаю первые макеты на CSS.</p>
+                    <a href="#" class="read-more">Читать далее →</a>
+                </article>
+            </div>
+        </section>
+        <section class="container" id="about">
+            <h2>Обо мне</h2>
+
+            <div class="author-card">
+               <div>
+                    <h3>Алексей</h3>
+                    <p>Начинающий разработчик. Учусь с нуля, делюсь опытом. Верю, что дорогу осилит идущий.</p>
+                </div>
+            </div>
+
+            <blockquote>
+                <p>Дорогу осилит идущий, а веб-разработку — усидчивый.</p>
+                <footer>— <cite>Народная мудрость (адаптировано)</cite></footer>
+            </blockquote>
+        </section>
+        <section class="container" id="contacts">
+            <h2>Свяжитесь со мной</h2>
+            <p>Заполните форму, и я отвечу в течение 24 часов.</p>
+
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-row">
+                    <p>
+                        <label for="name">Имя <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Ваше имя" required minlength="2">
+                    </p>
+                    <p>
+                        <label for="email">Email <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </p>
+                </div>
+
+                <p>
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 999 123-45-67">
+                </p>
+
+                <p>
+                    <label for="city">Город</label>
+                    <select id="city" name="city">
+                        <option value="">— Выберите —</option>
+                        <option value="msk">Москва</option>
+                        <option value="spb">Санкт-Петербург</option>
+                        <option value="kzn">Казань</option>
+                        <option value="other">Другой</option>
+                    </select>
+                </p>
+
+                <fieldset class="radio-group">
+                    <legend>Тема обращения <span class="required">*</span></legend>
+
+                    <label class="radio-label">
+                        <input type="radio" name="topic" value="question" checked>
+                        <span class="radio-circle"></span>
+                        Вопрос
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="topic" value="feedback">
+                        <span class="radio-circle"></span>
+                        Отзыв
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="topic" value="bug">
+                        <span class="radio-circle"></span>
+                        Нашёл ошибку
+                    </label>
+                </fieldset>
+
+                <p>
+                    <label for="message">Сообщение <span class="required">*</span></label>
+                    <textarea id="message" name="message" rows="5" placeholder="Ваше сообщение..." required></textarea>
+                </p>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" name="agree" required>
+                    <span class="checkbox-box"></span>
+                    <span>Я согласен с обработкой персональных данных <span class="required">*</span></span>
+                </label>
+
+                <div class="form-actions">
+                    <button type="submit">Отправить</button>
+                    <button type="reset">Очистить</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p><small>© 2026, Мой блог. Все права защищены.</small></p>
+        <p>
+            <a href="mailto:alex@example.com">alex@example.com</a>
+            <span class="separator">·</span>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span class="separator">·</span>
+            <a href="https://t.me/username" target="_blank" rel="noopener noreferrer">Telegram</a>
+        </p>
+    </footer>
+    <script type="module" src="index.js"></script>
+</body>
+</html>
